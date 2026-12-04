@@ -39293,7 +39293,7 @@ cc_prebuilt_library_shared {
                 "libbase",
                 "libstagefright_foundation",
                 "android.frameworks.sensorservice-V1-ndk",
-                "android.hardware.sensors-V2-ndk",
+                "android.hardware.sensors-V3-ndk",
                 "libc++",
                 "libc",
                 "libm",
