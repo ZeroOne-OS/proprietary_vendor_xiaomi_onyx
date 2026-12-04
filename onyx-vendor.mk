@@ -2229,6 +2229,7 @@ PRODUCT_PACKAGES += \
     libaudio_log_utils \
     libaudiocloudctrl \
     libaudioserviceexampleimpl \
+    libauto_focus_stark \
     libav_miwnsencoder \
     libbacklight-calib \
     libbase64 \
@@ -3157,9 +3158,11 @@ PRODUCT_PACKAGES += \
     libdisplaycount \
     libdisplaylog \
     libdither \
+    libdynamicelvss \
     libeyecare \
     libflatmode \
     libfpsmonitor \
+    libframemasterintf \
     libgf_hal \
     libhandgesture.arcsoft \
     libheichal \
@@ -3213,6 +3216,7 @@ PRODUCT_PACKAGES += \
     sensors.ultrasoundproximity \
     vendor.qti.gnss-V7-ndk \
     vendor.qti.gnss-service \
+    vendor.xiaomi.hardware.framemaster-V1-ndk \
     vendor.xiaomi.hardware.mediaeventgatherservice-V1-ndk \
     vendor.xiaomi.hardware.seccam-V1-ndk \
     odm_lib_rfsa_adsp_capi_elus_rx_so \
